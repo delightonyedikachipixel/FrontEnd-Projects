@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Management App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <nav class="navBar">
+            <div class="logoSection">
+                <img src="logo.png" alt="Logo">
+                <h1>To-Do List</h1>
+            </div>
+        </nav>
+
+        <div class="taskControls">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a task">
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+            <br><br>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search task">
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+        <div class="taskContainer">
+
+            <h2>Tasks</h2>
+
+            <ul id="taskList"></ul>
+
+        </div>
+
+    </div>
+
+    <script src="ToDoList.js"></script>
+
+</body>
+</html>
